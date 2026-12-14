@@ -1,13 +1,37 @@
-# winfind
+<div align="center">
 
-Launcher nativo para Windows 11 x86_64 no estilo **Spotlight + `Win+R`**, com índice de arquivos
-direto na **MFT do NTFS** (atualizado ao vivo pelo **USN Journal**) — feito para quem quer
-desativar o serviço Windows Search sem perder busca de arquivos e de aplicativos.
+<img src="assets/winfind.svg" alt="" width="96">
+
+# 🔍 winfind
+
+**Launcher nativo para Windows 11 no estilo Spotlight + `Win+R`, com indexador direto na MFT do NTFS.**
+
+Atualizado ao vivo pelo USN Journal, abertura em `< 15 ms`, calculadora inline e execução des-elevada — um único executável em Rust + Direct2D, sem `.NET` e sem Electron.
+
+[![Rust](https://img.shields.io/badge/Rust-edi%C3%A7%C3%A3o_2024-orange?logo=rust)](https://www.rust-lang.org/pt-BR)
+[![Plataforma](https://img.shields.io/badge/plataforma-Windows%2011%20x64-0078D6)](https://github.com/1155dosilicon/winfind)
+[![UI](https://img.shields.io/badge/UI-Win32%20%2B%20Direct2D-1f6feb)](https://github.com/1155dosilicon/winfind)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-22c55e)](LICENSE)
+
+[**⌨️ Atalhos**](#atalhos) · [**🔎 Prefixos**](#prefixos-da-barra-de-busca) · [**🚀 Instalação**](#instala%C3%A7%C3%A3o) · [**📝 Configuração**](#configura%C3%A7%C3%A3o)
+
+<img src="docs/img/busca.png" alt="winfind — Busca instantânea em centenas de milhares de arquivos" width="640">
+
+</div>
+
+---
+
+Feito para quem quer desativar o serviço Windows Search sem perder busca instantânea de arquivos e aplicativos:
 
 - **Um único `winfind.exe` estático** (~1,5–3 MB), sem .NET, sem WebView, sem Electron, **zero DLLs extras**.
 - Abertura instantânea (`< 15 ms`), latência por tecla `< 10 ms` em centenas de milhares de arquivos.
 - RAM em idle `< 50 MB`, CPU ~0% (só reage a eventos do USN Journal).
 - 100% offline, sem telemetria. Configuração e histórico ficam em `%LOCALAPPDATA%\winfind`.
+
+<p align="center">
+  <img src="docs/img/acoes.png" alt="winfind — Ações rápidas do sistema (:)" width="49%">
+  <img src="docs/img/calc.png" alt="winfind — Calculadora inline (=)" width="49%">
+</p>
 
 ## Atalhos
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#0B0F17"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="88" height="88" rx="22" fill="url(#bg)" stroke="#1F2937" stroke-width="2.5"/>
+  <!-- Lupa -->
+  <circle cx="43" cy="43" r="19" fill="#0F172A" stroke="url(#lens)" stroke-width="5"/>
+  <line x1="57" y1="57" x2="73" y2="73" stroke="url(#lens)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Raio de velocidade / índice NTFS dentro da lupa -->
+  <path d="M45 31 L36 44 H43 L41 55 L50 42 H43 Z" fill="#38BDF8"/>
+</svg>
