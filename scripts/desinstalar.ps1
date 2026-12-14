@@ -46,6 +46,8 @@ function Write-UninstallLog {
 # ------------------------------------------------------------ etapa de administrador
 if ($ehAdmin) {
     try {
+        # Sai de C:\Program Files\winfind caso tenha sido aberto de dentro dela (ex.: Aplicativos instalados)
+        Set-Location -LiteralPath $env:TEMP
         Get-Process winfind -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
         Start-Sleep -Seconds 1
 
@@ -81,6 +83,7 @@ if (-not $ehAdmin) {
         throw 'A elevação falhou: este processo não está como administrador.'
     }
 
+    Set-Location -LiteralPath $env:TEMP
     $logAdmin = Join-Path $env:TEMP 'winfind_desinstalar.log'
     Remove-Item -LiteralPath $logAdmin -Force -ErrorAction SilentlyContinue
     Write-Output 'Desinstalando (vai pedir permissão de administrador)...'

@@ -12,8 +12,9 @@ Atualizado ao vivo pelo USN Journal, abertura em `< 15 ms`, calculadora inline e
 [![Plataforma](https://img.shields.io/badge/plataforma-Windows%2011%20x64-0078D6)](https://github.com/1155dosilicon/winfind)
 [![UI](https://img.shields.io/badge/UI-Win32%20%2B%20Direct2D-1f6feb)](https://github.com/1155dosilicon/winfind)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-22c55e)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/1155dosilicon/winfind?label=vers%C3%A3o&color=22c55e)](https://github.com/1155dosilicon/winfind/releases/latest)
 
-[**⌨️ Atalhos**](#atalhos) · [**🔎 Prefixos**](#prefixos-da-barra-de-busca) · [**🚀 Instalação**](#instala%C3%A7%C3%A3o) · [**📝 Configuração**](#configura%C3%A7%C3%A3o)
+[**⬇️ Baixar**](https://github.com/1155dosilicon/winfind/releases/latest) · [**⌨️ Atalhos**](#atalhos) · [**🔎 Prefixos**](#prefixos-da-barra-de-busca) · [**🚀 Instalação**](#instala%C3%A7%C3%A3o) · [**📝 Configuração**](#configura%C3%A7%C3%A3o)
 
 <img src="docs/img/busca.png" alt="winfind — Busca instantânea em centenas de milhares de arquivos" width="640">
 
@@ -103,7 +104,14 @@ para o `Win+R`/`Win+S` nativo não competir com o winfind.
 
 ## Instalação
 
-PowerShell **normal** (não precisa abrir como administrador):
+### Baixar pronto (sem precisar do Rust)
+
+1. Baixe `winfind-<versão>-windows-x86_64.zip` na [página de Releases](https://github.com/1155dosilicon/winfind/releases/latest) e extraia para qualquer pasta.
+2. Dê dois cliques em **`Instalar.cmd`** (não precisa abrir como administrador — ele pede UAC uma única vez quando precisa).
+
+> Se o Windows SmartScreen mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo** (ou clique direito no `.zip` → **Propriedades** → marque **Desbloquear** antes de extrair).
+
+### Pelo código-fonte (PowerShell normal)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\instalar.ps1
@@ -131,6 +139,8 @@ Requisitos: Windows 11 x86_64 com volumes NTFS. `config.toml` e `frecency.json` 
 `%LOCALAPPDATA%\winfind` são **preservados** ao reinstalar.
 
 ## Desinstalação
+
+Vá em **Configurações → Aplicativos → winfind → Desinstalar**, dê dois cliques em **`Desinstalar.cmd`** na pasta extraída, ou rode no PowerShell:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\desinstalar.ps1
