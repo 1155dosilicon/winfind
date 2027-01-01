@@ -7,7 +7,7 @@ fn main() {
         res.set("ProductName", "winfind");
         res.set("CompanyName", "1155dosilicon");
         res.set("OriginalFilename", "winfind.exe");
-        res.set("LegalCopyright", "MIT, 1155dosilicon");
+        res.set("LegalCopyright", "No-OpenAI License 1.0, 1155dosilicon");
         res.compile().expect("falha ao embutir ícone do winfind");
     }
     println!("cargo:rerun-if-changed=assets/winfind.ico");

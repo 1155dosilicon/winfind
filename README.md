@@ -11,7 +11,7 @@ Atualizado ao vivo pelo USN Journal, abertura em `< 15 ms`, calculadora inline e
 [![Rust](https://img.shields.io/badge/Rust-edi%C3%A7%C3%A3o_2024-orange?logo=rust)](https://www.rust-lang.org/pt-BR)
 [![Plataforma](https://img.shields.io/badge/plataforma-Windows%2011%20x64-0078D6)](https://github.com/1155dosilicon/winfind)
 [![UI](https://img.shields.io/badge/UI-Win32%20%2B%20Direct2D-1f6feb)](https://github.com/1155dosilicon/winfind)
-[![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-22c55e)](LICENSE)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-No--OpenAI_1.0-22c55e)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/1155dosilicon/winfind?label=vers%C3%A3o&color=22c55e)](https://github.com/1155dosilicon/winfind/releases/latest)
 
 [**⬇️ Baixar**](https://github.com/1155dosilicon/winfind/releases/latest) · [**⌨️ Atalhos**](#atalhos) · [**🔎 Prefixos**](#prefixos-da-barra-de-busca) · [**🚀 Instalação**](#instala%C3%A7%C3%A3o) · [**📝 Configuração**](#configura%C3%A7%C3%A3o)
@@ -245,3 +245,7 @@ DirectWrite + DWM (Mica/Acrylic/Sólido, HiDPI), hotkey global + hook opcional `
 bandeja, instância única, des-elevação validada, fuzzy matcher ótimo + *frecency*, calculadora
 inline, ações rápidas do sistema, provedor de aplicativos (Menu Iniciar/`.lnk` + `App Paths` +
 `PATH`), modo `Win+R` com autocompletar (`Tab`) e scripts de instalação/desinstalação.
+
+## Licença
+
+[No-OpenAI Source-Available License 1.0](LICENSE): licença de protesto, *source-available*, sem direitos para a OpenAI nem para uso com os modelos dela ([sobre](https://github.com/1155dosilicon/no-openai-license)). Versões publicadas antes desta mudança continuam sob a licença anterior.
